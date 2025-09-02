@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Wordle Helper (In-Page Panel)",
+  "version": "2.0.0",
+  "description": "Floating panel with Wordle suggestions.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://www.nytimes.com/games/wordle/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.nytimes.com/games/wordle/*"],
+      "js": ["solver.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
